@@ -402,7 +402,7 @@ export default function Home() {
                   style={{ position: "absolute", inset: 0, zIndex: 20 }}
                 >
                   <PreviewReveal
-                    src="http://localhost:3000/generated.html"
+                    src="/generated.html"
                     personality={personality}
                     onRegenerate={handleReset}
                     onExportCode={() => { /* wire to export service */ }}
